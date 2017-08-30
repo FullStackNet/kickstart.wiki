@@ -1,1 +1,1 @@
-Welcome to the kickstart wiki!
+Welcome to the Kickstart wiki!

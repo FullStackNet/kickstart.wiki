@@ -1,4 +1,4 @@
-# Welcome to the Kickstart wiki!
+# Welcome to the Kickstart wiki!  
 
 ## What is Kickstart ?
 * basic introduction

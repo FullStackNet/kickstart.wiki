@@ -2,7 +2,7 @@
 
 ## What is kickstart and why use it ?
 
-Its a framework for building Web API & SDK and it is abstracted well to develop *any application*. It has advance database agnostic *Data Access Layer*. It provides automated scripts and procedures to deploy in a distributed environment. Using this framework you can create highly scalable, available, secured robust applications and can save 60% of your development time.
+Its a product development platform. It hides all the complexities from the developer and let them focus on the business logic of the app. It has a framework for building Web API & SDK and it is abstracted well to develop *any application*. It has advance database agnostic *Data Access Layer*. It provides automated scripts and procedures to deploy in a distributed environment. Using this framework you can create highly scalable, available, secured robust applications and can save 60% of your development time.
 
 ## Available Services :
 
